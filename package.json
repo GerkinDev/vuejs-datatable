@@ -86,7 +86,7 @@
         "moment": "^2.24.0",
         "node-sass": "^4.13.1",
         "rimraf": "^6.0.0",
-        "rollup": "^4.0.0",
+        "rollup": "^5.0.0",
         "@rollup/plugin-babel": "^7.0.0",
         "rollup-plugin-commonjs": "^10.1.0",
         "@rollup/plugin-json": "^6.0.0",
